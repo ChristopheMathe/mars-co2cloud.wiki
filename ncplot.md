@@ -1,4 +1,17 @@
-ok [varco2ice](ncplot-VarCo2ice)
+If you want to plot some figures with variable:
 
-new [newvarco2ice](ncplot/VarCo2ice)
-new new [newnewvarco2ice](/ChristopheMathe/mars-co2cloud/wiki/ncplot/VarCo2ice)
+## Carbon dioxide cycle
+
+* Carbon dioxide ice mass mixing ratio [(co2_ice)](ncplot-VarCo2ice)
+* Radius of CO<sub>2</sub> ice particles [(riceco2)](ncplot-VarRiceco2)
+* Number of condensation nuclei used for CO<sub>2</sub> clouds formation [(ccnNco2)](ncplot-VarCcnnco2)
+* Saturation of carbon dioxide [(satuco2)](ncplot-VarSatuco2)
+
+## Water cycle
+
+* Water ice mass mixing ratio [(h2o_ice)](ncplot-VarH2oice)
+* Saturation of water [(saturation)](ncplot-VarSaturation)
+
+## Others
+* Temperature [(temp)](ncplot-VarTemperature)
+* Emissivity [(emis)](ncplot-VarEmis)
