@@ -1,1 +1,1 @@
-ok [varco2ice](VarCo2ice)
+ok [varco2ice](ncplot/VarCo2ice)
