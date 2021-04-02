@@ -1,0 +1,1 @@
+go to [co2_ice](/ncplot/VarCo2ice)
