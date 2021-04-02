@@ -1,1 +1,0 @@
-go to [co2_ice](VarCo2ice)
