@@ -1,2 +1,0 @@
-- [Varco2](ncplot/VarCo2ice)
-- [Sidebar](_sidebar)
