@@ -15,3 +15,4 @@ If you want to plot some figures with variable:
 ## Others
 * Temperature [(temp)](ncplot-VarTemperature)
 * Emissivity [(emis)](ncplot-VarEmis)
+* Thermal flux [(fluxtop_lw, fluxsurf_lw)](ncplot-VarThermalflux)
