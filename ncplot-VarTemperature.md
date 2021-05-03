@@ -13,3 +13,9 @@ view_mode | axis-x           | axis-y    | information                          
 6         | ls               | altitude  | thermal structure in winter polar regions at 60°N/S
 601       |                  |           | compare with another run
 7         | xx               |xx         | [TBD] delta T zonal mean and altitude of cold pocket, compared to SPICAM data
+8         | longitude        | altitude  | Stationary wave, year mean at 0°N
+9         | ls               | altitude  | Stationary wave, at 0°N and -45°E
+10        | longitude        | l-time    | temperature along longitude and local time at 0.5 Pa, 0°N
+11        | longitude        | ls        | temperature along longitude and  solar longitude at 0.5 Pa, 0°N
+12        | ls               | l-time    | temperature local time - ls
+
