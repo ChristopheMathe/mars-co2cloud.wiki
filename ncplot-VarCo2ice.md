@@ -10,8 +10,7 @@ view_mode | axis-x    | axis-y   | information                                  
 202       |           |          | adapted for Anni paper                                                   | | 
 3         | longitude | latitude | CO2 ice coverage                                                         | |
 4         | latitude  | #clouds  | polar cloud distribution to compare with Fig.8 of Neumann+2003           | Above the areoid |
-5         | latitude  | altitude | cloud evolution with satuco2/temperature/radius/CCNCO2/H2o_ice for each  | | satuco2, temp, riceco2
-          |           |          | time, lat [-15:15]°N                                                     | | ccnNco2, h2o_ice 
+5         | latitude  | altitude | cloud evolution with satuco2/temperature/radius/CCNCO2/H2o_ice for each time, lat [-15:15]°N  | | satuco2, temp,  riceco2, ccnNco2, h2o_ice
 6         | ls        | altitude | MMR structure in winter polar regions at a given latitude                | |
 7         | longitude | latitude | Density column evolution in polar regions, polar projection              | |
 8         | ls        | altitude | h2o_ice profile with co2_ice presence                                    | | h2o_ice 
