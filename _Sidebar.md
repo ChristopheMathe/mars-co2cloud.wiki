@@ -1,1 +1,0 @@
-The CO<sub>2</sub> ice mass mixing ratio (var=co2_ice)
