@@ -26,17 +26,10 @@ If you want to plot some figures with variable:
 
 ## 2. packages
 
-### 2. 1. constant_parameter.py
-
-### 2. 2. create_infofile.py
-
-### 2. 3. data_processing.py
-
-### 2. 4. displays.py
-
-### 2. 5. lib_functions.py
-
-### 2. 6. lib_observation.py 
-
-### 2. 7. ncdump.py
-[ncdump](packages-ncdump)
+* [constant_parameter](packages-constant_parameter)
+* [create_infofile](packages-create_infofile)
+* [data_processing](packages-data_processing)
+* [displays](packages-displays)
+* [lib_fucntions](packages-lib_functions)
+* [lib_observation](packages-lib_observation) 
+* [ncdump](packages-ncdump)
