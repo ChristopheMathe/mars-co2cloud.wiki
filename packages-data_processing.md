@@ -1,6 +1,9 @@
 In this module, definition name is build as follow: the variable name (if it is specific to it, if not we use vars) and what we do.
  
-# 1. def co2ice_at_viking_lander_site(info_netcdf):
+# 1. CO2 ice at the surface
+```
+def co2ice_at_viking_lander_site(info_netcdf):
+----------------------------------------------
 Purpose: Select the CO2 ice at the surface at Viking landers location  
          # Viking 1: (22.27°N, 312.05°E so -48°E) near Chryse Planitia  
          # https://nssdc.gsfc.nasa.gov/planetary/viking.html  
@@ -11,8 +14,12 @@ Inputs: info_netcdf = the object info_netcdf
 Return: data_at_viking1 = CO2 ice at the surface at Vikin lander 1 site  
         data_at_viking2 = CO2 ice at the surface at Vikin lander 2 site  
         data_time       = the time axis  
+```
 
-# 2. co2ice_polar_cloud_distribution(info_netcdf, normalization):
+# 2. CO2 ice in the atmosphere
+```
+def co2ice_polar_cloud_distribution(info_netcdf, normalization):
+----------------------------------------------------------------
 Purpose: polar CO2 cloud distribution to compare with Fig.8 of Neumann et al. (2003)   
 
 Inputs: info_netcdf = the object info_netcdf  
@@ -22,7 +29,7 @@ Return: distribution_north = CO<sub>2</sub> ice cloud distribution in the northe
         distribution_south = CO<sub>2</sub> ice cloud distribution in the southern polar region  
         latitude_north     = northern latitudes selected  
         latitude_south     = southern latitudes selected  
-
+```
 
 ```
 def co2ice_cloud_evolution(info_netcdf):
@@ -117,7 +124,7 @@ Return: data_co2ice_coverage      = CO2 ice coverage data
         data_co2ice_coverage_meso = CO2 ice coverage above 10 Pa data
 ```
 
-
+# 3. Emissivity (integrated)
 ```
 def emis_polar_winter_gg2020_fig13(info_netcdf):
 ------------------------------------------------
@@ -131,6 +138,7 @@ Return: data_mean_np = emissivity data in the northern polar region
         data_mean_sp = emissivity data in the southern polar region
 ```
 
+# 4. Radiative fluxes
 ```
 def flux_lw_apparent_temperature_zonal_mean(info_netcdf):
 ---------------------------------------------------------
@@ -143,7 +151,7 @@ Return:
     return temperature_apparent
 ```
 
-
+# 5. Water ice in the atmosphere
 ```
 def h2o_ice_alt_ls_with_co2_ice(info_netcdf, directory, files):
 ---------------------------------------------------------------
@@ -156,7 +164,7 @@ Return:
     return zonal_mean, zonal_mean_co2_ice, latitude_out
 ```
 
-
+# 6. Surface pressure 
 ```
 def ps_at_viking(info_netcdf):
 ------------------------------
@@ -172,6 +180,7 @@ Return:
     return data_pressure_at_viking1, latitude1, longitude1, data_pressure_at_viking2, latitude2, longitude2, data_ls
 ```
 
+7. CO2 ice radius particles
 ```
 def riceco2_local_time_evolution(info_netcdf, latitude):
 --------------------------------------------------------
@@ -250,7 +259,7 @@ Return:
     return data_zonal_mean_north.T, data_zonal_mean_south.T, stddev_north.T, stddev_south.T
 ```
 
-
+# 8. CO2 saturation
 ```
 def satuco2_zonal_mean_with_co2_ice(info_netcdf):
 -------------------------------------------------
@@ -316,6 +325,7 @@ Return:
     return data_maxval.T, data_altval.T
 ```
 
+# 9. Temperature
 ```
 def temp_gg2011_fig6(info_netcdf):
 ----------------------------------
@@ -403,6 +413,7 @@ Return:
     return
 ```
 
+10. Any variables
 ```
 def vars_altitude_ls(info_netcdf, latitude):
 --------------------------------------------
