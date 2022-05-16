@@ -1,33 +1,27 @@
 In this module, definition name is build as follow: the variable name (if it is specific to it, if not we use vars) and what we do.
  
-```
-def co2ice_at_viking_lander_site(info_netcdf):
-----------------------------------------------
-Purpose: Select the CO2 ice at the surface at Viking landers location
-         # Viking 1: (22.27°N, 312.05°E so -48°E) near Chryse Planitia
-         # https://nssdc.gsfc.nasa.gov/planetary/viking.html
-         # Viking 2:  (47.67°N, 134.28°E) near Utopia Planitia
+# 1. def co2ice_at_viking_lander_site(info_netcdf):
+Purpose: Select the CO2 ice at the surface at Viking landers location  
+         # Viking 1: (22.27°N, 312.05°E so -48°E) near Chryse Planitia  
+         # https://nssdc.gsfc.nasa.gov/planetary/viking.html  
+         # Viking 2:  (47.67°N, 134.28°E) near Utopia Planitia  
 
-Inputs: info_netcdf = the object info_netcdf
+Inputs: info_netcdf = the object info_netcdf  
 
-Return: data_at_viking1 = CO2 ice at the surface at Vikin lander 1 site
-        data_at_viking2 = CO2 ice at the surface at Vikin lander 2 site
-        data_time       = the time axis
-```
+Return: data_at_viking1 = CO2 ice at the surface at Vikin lander 1 site  
+        data_at_viking2 = CO2 ice at the surface at Vikin lander 2 site  
+        data_time       = the time axis  
 
-```
-def co2ice_polar_cloud_distribution(info_netcdf, normalization):
-----------------------------------------------------------------
-Purpose: polar CO2 cloud distribution to compare with Fig.8 of Neumann et al. (2003) 
+# 2. co2ice_polar_cloud_distribution(info_netcdf, normalization):
+Purpose: polar CO2 cloud distribution to compare with Fig.8 of Neumann et al. (2003)   
 
-Inputs: info_netcdf = the object info_netcdf
-        normalization = normalize results to 2000 counts like Fig.8 of Neumann
+Inputs: info_netcdf = the object info_netcdf  
+        normalization = normalize results to 2000 counts like Fig.8 of Neumann  
 
-Return: distribution_north = CO<sub>2</sub> ice cloud distribution in the northern polar region
-        distribution_south = CO<sub>2</sub> ice cloud distribution in the southern polar region
-        latitude_north     = northern latitudes selected
-        latitude_south     = southern latitudes selected
-```
+Return: distribution_north = CO<sub>2</sub> ice cloud distribution in the northern polar region  
+        distribution_south = CO<sub>2</sub> ice cloud distribution in the southern polar region  
+        latitude_north     = northern latitudes selected  
+        latitude_south     = southern latitudes selected  
 
 
 ```
