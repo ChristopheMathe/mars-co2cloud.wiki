@@ -8,5 +8,5 @@ You will find here information about all python scripts.
 go to [ncplot](ncplot)
 
 ## packages
-go to [packages/ncdump](packages/ncdump)
+go to [ncdump](packages-ncdump)
 
