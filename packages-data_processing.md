@@ -49,10 +49,10 @@ Return: data_satuco2 = CO2 saturation data
 ```
 def co2ice_cloud_localtime_along_ls(info_netcdf):
 -------------------------------------------------
-Purpose: compute the zonal mean and latitudinal mean (if boundaries given) of CO2 ice [mass mixing ratio/column density] 
-         for each local time along the year.
+Purpose: compute the zonal mean and latitudinal mean (if boundaries given) of CO2 ice
+         [mass mixing ratio/column density] for each local time along the year.
 
-view_mode: 9, 901
+view_mode: [co2_ice: 9, 901]
 
 Inputs: info_netcdf = the object info_netcdf
 
@@ -64,63 +64,77 @@ Return: altitude_min = minimum altitude given
 ```
 def co2ice_cumulative_masses_polar_cap(info_netcdf):
 ----------------------------------------------------
-Purpose:
+Purpose: CO2 ice cumulative masses at the surface in polar cap region, in order to compare with
+         fig.10 of Hu et al. (2012). It works for a Mars PCM simulation configuration: iphy=10
+         and ecritphy=80. Change the parameter `ptimestep` in `constant_parameter.py` if your
+         simulation was performed with a different configuration.
 
-Inputs:
+View mode: [co2ice: 2]
 
-Return:
-    return [accumulation_co2ice_north, accumulation_co2ice_south, accumulation_precip_co2_ice_north,
-            accumulation_precip_co2_ice_south, accumulation_direct_condco2_north, accumulation_direct_condco2_south]
+Inputs: info_netcdf = the object info_netcdf
+
+Return: accumulation_co2ice_north = total amount of CO2 ice at the surface in the northern polar region
+        accumulation_co2ice_south = total amount of CO2 ice at the surface in the southern polar region
+        accumulation_precip_co2_ice_north = precipitation deposit of CO2 ice at the surface in the northern polar region
+        accumulation_precip_co2_ice_south = precipitation deposit of CO2 ice at the surface in the southern polar region
+        accumulation_direct_condco2_north = direct condensation of CO2 ice at the surface in the northern polar region
+        accumulation_direct_condco2_south = direct condensation of CO2 ice at the surface in the southern polar region
 ```
 
 
 ```
 def co2ice_time_mean(info_netcdf, duration, column=None):
 ---------------------------------------------------------
-Purpose:
+Purpose: Polar plot every 30° ls mean, column density, lat=60°-90°
 
-Inputs:
+View mode: [co2_ice: 14] [co2ice: 3]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
+        duration    = the time binning
+        column      = if you want to compute the CO2 ice column density
 
-    return time
+Return: time = axis time binning
 ```
 
 
 ```
 def co2ice_density_column_evolution(info_netcdf):
 -------------------------------------------------
-Purpose:
+Purpose: Column density evolution in polar region, polar projection
 
-Inputs:
+View mode: [co2_ice: 7]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return time_range, latitudes
+Return: time_range = the time axis selected
+        latitudes  = latitudes selected
 ```
 
 ```
 def co2ice_coverage(info_netcdf):
 ---------------------------------
-Purpose:
+Purpose: Compute the percentage of year covered by CO2 ice in the atmosphere.
 
-Inputs:
+View mode: [co2_ice: 3]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return data_co2ice_coverage, data_co2ice_coverage_meso
+Return: data_co2ice_coverage      = CO2 ice coverage data
+        data_co2ice_coverage_meso = CO2 ice coverage above 10 Pa data
 ```
 
 
 ```
 def emis_polar_winter_gg2020_fig13(info_netcdf):
 ------------------------------------------------
-Purpose:
+Purpose: Polar plot time mean during winter, to compare with fig. 13 of Gary-Bicas et al. (2020)
 
-Inputs:
+View mode: [emis: 3]
 
-Return:
-    return data_mean_np, data_mean_sp
+Inputs: info_netcdf = the object info_netcdf
+
+Return: data_mean_np = emissivity data in the northern polar region
+        data_mean_sp = emissivity data in the southern polar region
 ```
 
 ```
