@@ -3,22 +3,22 @@ In this module, definition name is build as follow: the variable name (if it is 
 ```
 def co2ice_at_viking_lander_site(info_netcdf):
 ----------------------------------------------
-Purpose: Select the CO<sub>2</sub> ice at the surface at Viking landers location
+Purpose: Select the CO2 ice at the surface at Viking landers location
          # Viking 1: (22.27°N, 312.05°E so -48°E) near Chryse Planitia
          # https://nssdc.gsfc.nasa.gov/planetary/viking.html
          # Viking 2:  (47.67°N, 134.28°E) near Utopia Planitia
 
 Inputs: info_netcdf = the object info_netcdf
 
-Return: data_at_viking1 = CO<sub>2</sub> ice at the surface at Vikin lander 1 site
-        data_at_viking2 = CO<sub>2</sub> ice at the surface at Vikin lander 2 site
+Return: data_at_viking1 = CO2 ice at the surface at Vikin lander 1 site
+        data_at_viking2 = CO2 ice at the surface at Vikin lander 2 site
         data_time       = the time axis
 ```
 
 ```
 def co2ice_polar_cloud_distribution(info_netcdf, normalization):
 ----------------------------------------------------------------
-Purpose: polar CO<sub>2</sub> cloud distribution to compare with Fig.8 of Neumann et al. (2003) 
+Purpose: polar CO2 cloud distribution to compare with Fig.8 of Neumann et al. (2003) 
 
 Inputs: info_netcdf = the object info_netcdf
         normalization = normalize results to 2000 counts like Fig.8 of Neumann
@@ -33,29 +33,32 @@ Return: distribution_north = CO<sub>2</sub> ice cloud distribution in the northe
 ```
 def co2ice_cloud_evolution(info_netcdf):
 ----------------------------------------
-Purpose: cloud evolution with CO<sub>2</sub> saturation, temperature, CO2 ice radius particles, CCN used, and water ice for each time, mean
-         over latitudes 15°S and 15°N
+Purpose: cloud evolution with CO2 saturation, temperature, CO2 ice radius particles, CCN used,
+         and water ice for each time, mean over latitudes 15°S and 15°N
 
 Inputs: info_netcdf = the object info_netcdf
 
-Return: data_satuco2 =
-        data_temp    = 
-        data_riceco2 =
-        data_ccnco2  =
-        data_h2o_ice =
-        latitudes    =
+Return: data_satuco2 = CO2 saturation data
+        data_temp    = temperature data
+        data_riceco2 = CO2 ice radius particles data
+        data_ccnco2  = CCN used data
+        data_h2o_ice = water ice data
+        latitudes    = latitudes selected
 ```
 
 ```
 def co2ice_cloud_localtime_along_ls(info_netcdf):
 -------------------------------------------------
-Purpose:
+Purpose: compute the zonal mean and latitudinal mean (if boundaries given) of CO2 ice [mass mixing ratio/column density] 
+         for each local time along the year.
 
-Inputs:
+view_mode: 9, 901
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return altitude_min, latitude_min, latitude_max
+Return: altitude_min = minimum altitude given
+        latitude_min = latitude bottom boundary
+        latitude_max = latitude top boundary
 ```
 
 ```
