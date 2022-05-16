@@ -142,124 +142,121 @@ Return: data_mean_np = emissivity data in the northern polar region
 ```
 def flux_lw_apparent_temperature_zonal_mean(info_netcdf):
 ---------------------------------------------------------
-Purpose:
+Purpose: Compute the apparent temperature using the equation Flux = sigma T^4
 
-Inputs:
+View mode: [fluxtop_lw: 3]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return temperature_apparent
+Return: temperature_apparent
 ```
 
 # 5. Water ice in the atmosphere
 ```
 def h2o_ice_alt_ls_with_co2_ice(info_netcdf, directory, files):
 ---------------------------------------------------------------
-Purpose:
+Purpose: Water ice profiles with CO2 ice profiles
 
-Inputs:
+View mode: [h2o_ice: 8]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf  
+        directory   = path where filename was found 
+        files       = list of netCDF files available in `directory`
 
-    return zonal_mean, zonal_mean_co2_ice, latitude_out
+Return: zonal_mean         = zonal mean of water ice data
+        zonal_mean_co2_ice = zonal mean of CO2 ice data
+        latitude_out       = latitude selected
 ```
 
 # 6. Surface pressure 
 ```
 def ps_at_viking(info_netcdf):
 ------------------------------
-Purpose:
-
-Inputs:
-
-Return:
-
-    # Viking 1: (22.27°N, 312.05°E so -48°E) near Chryse Planitia
+Purpose: zonal mean at viking land site
     # https://nssdc.gsfc.nasa.gov/planetary/viking.html
+    # Viking 1: (22.27°N, 312.05°E so -48°E) near Chryse Planitia
     # Viking 2:  (47.67°N, 134.28°E) near Utopia Planitia
-    return data_pressure_at_viking1, latitude1, longitude1, data_pressure_at_viking2, latitude2, longitude2, data_ls
+
+View mode: [ps: 2]
+
+Inputs: info_netcdf = the object info_netcdf  
+
+Return: data_pressure_at_viking1 = zonal mean of surface pressure at Viking lander 1 site
+        latitude1                = latitude of the cell at Viking lander 1 site
+        longitude1               = longitude of the cell at Viking lander 1 site
+        data_pressure_at_viking2 = zonal mean of surface pressure at Viking lander 2 site
+        latitude2                = latitude of the cell at Viking lander 2 site
+        longitude2               = longitude of the cell at Viking lander 2 site
+        data_ls                  = the time axis
 ```
 
 7. CO2 ice radius particles
 ```
 def riceco2_local_time_evolution(info_netcdf, latitude):
 --------------------------------------------------------
-Purpose:
+Purpose: radius local time evolution at a latitude
 
-Inputs:
+View mode: [riceco2: 8]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf  
+        latitude    = the latitude choose by the user 
 
-    return data_mean * 1e6, data_std, latitude
+Return: data_mean * 1e6 = the radius mean and convert to µm
+        data_std        = the standard deviation of the mean
+        latitude        = the closest latitude on the Mars PCM grid
 ```
 
 
 ```
 def riceco2_mean_local_time_evolution(info_netcdf):
 ---------------------------------------------------
-Purpose:
+Purpose: mean radius local time evolution at latitude, compute the zonal mean
 
-Inputs:
+View mode: [riceco2: 9]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf  
 
-    return data_min_radius, data_max_radius, data_mean_radius, data_mean_alt, data_std_radius, data_min_alt, \
-           data_max_alt, latitudes
-```
-
-
-```
-def riceco2_max_day_night(info_netcdf):
----------------------------------------
-Purpose:
-
-Inputs:
-
-Return:
-
-    return
+Return: data_min_radius  = minimum radius found
+        data_max_radius  = maximum radius found
+        data_mean_radius = mean radius
+        data_mean_alt    = roughly mean altitude where radius were found
+        data_std_radius  = standard deviation of the mean radius
+        data_min_alt     = minimum altitude where radius were found
+        data_max_alt     = maximum altitude where radius were found
+        latitudes        = latitudes selected
 ```
 
 
 ```
 def riceco2_top_cloud_altitude(info_netcdf):
 --------------------------------------------
-Purpose:
+Purpose: altitude of top clouds using equation 22 from Tobie et al. (2003), in order to
+         compare with MOLA observations.
 
-Inputs:
+View mode: [riceco2: 3, 301]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf  
 
-    return top_cloud
-```
-
-
-```
-def riceco2_zonal_mean_co2ice_exists(info_netcdf):
---------------------------------------------------
-Purpose:
-
-Inputs:
-
-Return:
-
-    return zonal_mean, latitude_selected
+Return: top_cloud = altitude of top cloud as seen by MOLA
 ```
 
 
 ```
 def riceco2_polar_latitudes(info_netcdf):
 -----------------------------------------
-Purpose:
+Purpose: radius structure in polar regions for each latitudes, diurnal and zonal mean
 
-Inputs:
+View mode: [riceco2: 7]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf  
 
-    return data_zonal_mean_north.T, data_zonal_mean_south.T, stddev_north.T, stddev_south.T
+Return: data_zonal_mean_north.T = radius mean in the northern polar region (transposed for display)
+        data_zonal_mean_south.T = radius mean in the southern polar region
+        stddev_north.T          = standard deviation attached in the northern polar region   
+        stddev_south.T          = standard deviation attached in the southern polar region 
 ```
 
-# 8. CO2 saturation
+# 8. Saturation of CO2
 ```
 def satuco2_zonal_mean_with_co2_ice(info_netcdf):
 -------------------------------------------------
@@ -413,7 +410,7 @@ Return:
     return
 ```
 
-10. Any variables
+# 10. Any variables
 ```
 def vars_altitude_ls(info_netcdf, latitude):
 --------------------------------------------
