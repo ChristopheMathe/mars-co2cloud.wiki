@@ -260,92 +260,115 @@ Return: data_zonal_mean_north.T = radius mean in the northern polar region (tran
 ```
 def satuco2_zonal_mean_with_co2_ice(info_netcdf):
 -------------------------------------------------
-Purpose:
+Purpose: zonal mean of saturation, for 3 latitudes, with co2ice mmr
 
-Inputs:
+View mode: [satuco2: 1]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf  
 
-    return [data_satuco2_north, data_satuco2_eq, data_satuco2_south, data_co2ice_north, data_co2ice_eq,
-            data_co2ice_south, north_latitude_selected, eq_latitude_selected, south_latitude_selected, binned]
+Return: data_satuco2_north      = zonal mean of CO2 saturation close to 80°N
+        data_satuco2_eq         = zonal mean of CO2 saturation close to 0°N
+        data_satuco2_south      = zonal mean of CO2 saturation close to 80°S
+        data_co2ice_north       = zonal mean of CO2 ice column density close to 80°N
+        data_co2ice_eq          = zonal mean of CO2 ice column density close to 0°N
+        data_co2ice_south       = zonal mean of CO2 ice column density close to 80°S
+        north_latitude_selected = latitude close to 80°N
+        eq_latitude_selected    = latitude close to 0°N
+        south_latitude_selected = latitude close to 80°S
+        binned                  = True/False data binned
 ```
 
 
 ```
 def satuco2_time_mean_with_co2_ice(info_netcdf):
 ------------------------------------------------
-Purpose:
+Purpose: saturation with co2ice mmr: [0:30]°ls SP, [0:30] EQ, [270-300]°ls NP 
 
-Inputs:
+View mode: [satuco2: 3]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf 
 
-    return data_satuco2_north, data_satuco2_eq, data_satuco2_south, data_co2ice_north, data_co2ice_eq, \
-           data_co2ice_south, north, equator, south
+Return: data_satuco2_north = CO2 saturation in the northern polar region 
+        data_satuco2_eq    = CO2 saturation in the equatorial region
+        data_satuco2_south = CO2 saturation in the southern polar region
+        data_co2ice_north  = CO2 ice in the northern polar region
+        data_co2ice_eq     = CO2 ice in the equatorial region
+        data_co2ice_south  = CO2 ice in the southern polar region
+        north              = 80°N
+        equator            = 0°N
+        south              = 80°S
 ```
 
 
 ```
 def satuco2_hu2012_fig9(info_netcdf):
 -------------------------------------
-Purpose:
+Purpose: Thickness atmosphere layer in polar regions, in order to compare to
+         Fig. 9 from Hu et al. (2012)
 
-Inputs:
+View mode: [satuco2: 4]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf 
 
-    return data_icelayer, data_icelayer_std
+Return: data_icelayer     = mean thickness layer
+        data_icelayer_std = standard deviation of the thickness layer
 ```
 
 
 ```
 def satuco2_altitude_longitude(info_netcdf):
 --------------------------------------------
-Purpose:
+Purpose: Saturation at 0°N along longitude
 
-Inputs:
+View mode: [satuco2, 5]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf 
 
-    return data
+Return: data = time mean of CO2 saturation
 ```
 
 ```
 def satuco2_maxvalue_with_maxalt(info_netcdf):
 ----------------------------------------------
-Purpose:
+Purpose: Max saturation with its location
 
-Inputs:
+View mode: [satuco2, 7]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf 
 
-    return data_maxval.T, data_altval.T
+Return: data_maxval.T = max value of CO2 saturation data (transposed for display)
+        data_altval.T = altitude of these max values
 ```
 
 # 9. Temperature
 ```
 def temp_gg2011_fig6(info_netcdf):
 ----------------------------------
-Purpose:
+Purpose: temperature - CO2 condensation temperature between Ls=120–150° at
+         longitude 0°E and latitude 0°N, in order to compare to Fig. 6 from
+         Gonzalez-Galindo et al. (2011)
 
-Inputs:
+View mode: [temp: 1]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf 
 
-    return data_p, data_local_time
+Return: data = data processed
+        data_local_time = local time axis
 ```
 
 
 ```
 def temp_gg2011_fig7(info_netcdf):
 ----------------------------------
-Purpose:
+Purpose: temperature - CO2 condensation temperature between Ls=0–30°, at 16h local time,
+         in order to compare to Fig. 7 from Gonzalez-Galindo (2011)
 
-Inputs:
+View mode: [temp: 2]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf 
 
-    return data_final, data_surface_local
+Return: data_final = data processed
+        data_surface_local = altitude axis
 ```
 
 ```
@@ -353,11 +376,12 @@ def temp_gg2011_fig8(info_netcdf):
 ----------------------------------
 Purpose:
 
+View mode:
+
 Inputs:
 
-Return:
-
-    return data_zonal_mean_16h, data_thermal_tide
+Return: data_zonal_mean_16h =
+        data_thermal_tide =
 ```
 
 ```
