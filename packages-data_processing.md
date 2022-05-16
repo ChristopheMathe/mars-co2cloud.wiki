@@ -432,83 +432,101 @@ Return: data_north = zonal mean temperature at 60°N
 ```
 def temp_cold_pocket(info_netcdf):
 ----------------------------------
-Purpose:
+Purpose: zonal mean of temperature - CO2 condensation temperature, and
+         altitude of cold pockets, in order to compared to SPICAM data
 
 View mode: [temp: 7]
 
-Inputs:
+Inputs: info_netcdf = the object info_netcdf
 
 Return:
-
-    return
 ```
 
 # 10. Any variables
 ```
 def vars_altitude_ls(info_netcdf, latitude):
 --------------------------------------------
-Purpose:
+Purpose: diurnal mean and latitudinal mean of variable, in order to
+         plot figure in x=solar longitude, y=altitude.
 
-Inputs:
+View mode: [co2_ice: 6], [temp: 14]
+
+Inputs: info_netcdf = the object info_netcdf
+        latitude    = selected latitude
 
 Return:
-
-    return
 ```
 
 ```
 def vars_extract_at_grid_point(info_netcdf, latitude, longitude):
 -----------------------------------------------------------------
-Purpose:
+Purpose: follow variable profile evolution at a grid cell, in order to plot
+         figure in x=time, y=altitude
 
-Inputs:
+View mode: [co2_ice: 13], [temp: 9]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
+        latitude    = selected latitude
+        longitude   = selected longitude
 
-    return data.T
+Return: data.T = variable data (transposed for display)
 ```
 
 
 ```
 def vars_max_value_with_others(info_netcdf):
 --------------------------------------------
-Purpose:
+Purpose: maximum in altitude and longitude, with others variables at these places
 
-Inputs:
+View mode: [co2_ice: 1]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return max_mmr, max_temp, max_satu, max_radius * 1e6, max_ccn_n, max_alt
+Return: max_mmr          = max value of mass mixing ratio (CO2 ice, water ice, etc)
+        max_temp         = temperature at max_mmr location
+        max_satu         = CO2 saturation at max_mmr location
+        max_radius * 1e6 = CO2 ice radius at max_mmr location, and converted to µm
+        max_ccn_n        = CCN used for CO2 ice at max_mmr location
+        max_alt          = altitude at max_mmr location
 ```
 
 ```
 def vars_time_mean(info_netcdf, duration):
 ------------------------------------------
-Purpose:
+Purpose: compute time mean, or by binning with a 'duration' set 
 
-Inputs:
+View mode: [emis: 2, 201], [h2o_ice_s: 1], [radflux: 2], [tsurf: 2] and
+           those in def co2ice_time_mean
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return data_mean, time_bin
+Return: data_mean = data processed
+        time_bin  = time axis
 ```
 
 ```
 def vars_zonal_mean(data_input, local_time=None, layer=None, flip=None):
 ------------------------------------------------------------------------
-Purpose:
+Purpose: compute the zonal mean, at an altitude layer or not
 
-Inputs:
+View mode: [co2ice: 1], [emis: 1],  [ps: 1], [radflux: 1], [riceco2: 5], [tau: 1],
+           [tau1mic: 1], [tauTES: 1], [temp: 5], [tsurf: 1]
 
-Return:
+Inputs: data_input = can be either info_file object or an array data
+        local_time = if more than 1 local time, compute diurnal mean 
+        layer      = compute the zonal mean at the layer level, otherwise save the altitude dimension
+        flip       = flip data (for display)
 
-    return zonal_mean, layer_selected
+Return: zonal_mean     = zonal mean of variable
+        layer_selected = index of layer in altitude axis
 ```
 
 ```
 def vars_zonal_mean_column_density(info_netcdf):
 ------------------------------------------------
 Purpose:
+
+View mode:
 
 Inputs:
 
