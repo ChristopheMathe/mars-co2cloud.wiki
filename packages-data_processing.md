@@ -524,87 +524,103 @@ Return: zonal_mean     = zonal mean of variable
 ```
 def vars_zonal_mean_column_density(info_netcdf):
 ------------------------------------------------
-Purpose:
+Purpose: zonal mean column density of variable
 
-View mode:
+View mode: [co2_ice: 2, 201, 202]
 
-Inputs:
+Inputs: info_netcdf = the object info_netcdf
 
-Return:
-
-    return idx_altitude_min, idx_altitude_max
+Return: idx_altitude_min = bottom altitude index
+        idx_altitude_max = top altitude index
 ```
 
 ```
 def vars_zonal_mean_where_co2ice_exists(info_netcdf, polar_region):
 -------------------------------------------------------------------
-Purpose:
+Purpose: mean radius profile along year, with global mean radius 
 
-Inputs:
+View mode: [riceco2: 6]
 
-Return:
+Inputs: info_netcdf  = the object info_netcdf
+        polar_region = if True, compute only in polar region 45°-90° N/S
 
-    return list_data
+Return: list_data = list of mean radius profiles data
 ```
 
 ```
 def vars_zonal_mean_in_time_co2ice_exists(info_netcdf):
 -------------------------------------------------------
-Purpose:
+Purpose: zonal mean variable at a latitude where co2_ice exists. Time binning is possible
 
-Inputs:
+View mode: [riceco2: 1], [ccnNco2: 1]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf 
 
-    return list_data, filenames, latitude_selected, list_time_selected
+Return: list_data          = list data if binning is asked by user
+        filenames          = list of save name attached to data
+        latitude_selected  = selected latitude
+        list_time_selected = time axis
 ```
 
 ```
 def vars_localtime_longitude(info_netcdf, latitude, altitude, density=None):
 ----------------------------------------------------------------------------
-Purpose:
+Purpose: variable along longitude and local time, latitudinal mean (if more than one latitude),
+         altitude mean (if more than one altitude).
 
-Inputs:
+View mode: [co2_ice: 10, 101, 102], [temp: 10, 101, 102]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
+        latitude    = latitude selected
+        altitude    = altitude selected
+        density     = True/False compute column density
 
-    return data_mean
+Return: data_mean = data processed
 ```
 
 ```
 def vars_ls_longitude(info_netcdf, latitude, altitude, density=None):
 ---------------------------------------------------------------------
-Purpose:
+Purpose: variable along longitude and solar longitude, latitudinal mean (if more than two latitude),
+         altitude mean (if more than one altitude), diurnal mean (if more than one local time).
 
-Inputs:
+View mode: [co2_ice: 11, 111, 112], [co2ice: 5], [temp: 11, 111, 112]
+
+Inputs: info_netcdf = the object info_netcdf
+        latitude    = latitude selected
+        altitude    = altitude selected
+        density     = True/False compute column density
 
 Return:
-
-    return
 ```
 
 ```
 def vars_localtime_ls(info_netcdf, latitude, altitude):
 -------------------------------------------------------
-Purpose:
+Purpose: zonal mean evolution of variable at a latitude and altitude location, in order to
+         plot figure x=solar longitude, y=local time
+         
+View mode: [co2_ice: 9, 901], [satuco2: 6], [temp: 12]
 
-Inputs:
+Inputs: info_netcdf = the object info_netcdf
+        latitude    = latitude selected
+        altitude    = altitude selected
 
-Return:
-
-    return data.T
+Return: data.T = data processed (transposed for display)
 ```
 
 ```
 def vars_min_mean_max(info_netcdf, latitude, altitude):
 -------------------------------------------------------
-Purpose:
+Purpose: min, mean, max temperature, zonal mean, above 1 Pa, [-15:15]N (.dat)
 
-Inputs:
+View mode: [temp: 13]
+
+Inputs: info_netcdf = the object info_netcdf
+        latitude    = latitude selected
+        altitude    = altitude selected
 
 Return:
-
-    return
 ```
 
 ```
@@ -614,3 +630,4 @@ def vars_select_profile(info_netcdf):
     print('Perform a list of extracted profile')
     print(info_netcdf.data_target)
     exit()
+```
