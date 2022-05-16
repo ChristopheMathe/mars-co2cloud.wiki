@@ -16,6 +16,26 @@ Return: data_at_viking1 = CO2 ice at the surface at Vikin lander 1 site
         data_time       = the time axis  
 ```
 
+```
+def co2ice_cumulative_masses_polar_cap(info_netcdf):
+----------------------------------------------------
+Purpose: CO2 ice cumulative masses at the surface in polar cap region, in order to compare with
+         fig.10 of Hu et al. (2012). It works for a Mars PCM simulation configuration: iphy=10
+         and ecritphy=80. Change the parameter `ptimestep` in `constant_parameter.py` if your
+         simulation was performed with a different configuration.
+
+View mode: [co2ice: 2]
+
+Inputs: info_netcdf = the object info_netcdf
+
+Return: accumulation_co2ice_north = total amount of CO2 ice at the surface in the northern polar region
+        accumulation_co2ice_south = total amount of CO2 ice at the surface in the southern polar region
+        accumulation_precip_co2_ice_north = precipitation deposit of CO2 ice at the surface in the northern polar region
+        accumulation_precip_co2_ice_south = precipitation deposit of CO2 ice at the surface in the southern polar region
+        accumulation_direct_condco2_north = direct condensation of CO2 ice at the surface in the northern polar region
+        accumulation_direct_condco2_south = direct condensation of CO2 ice at the surface in the southern polar region
+```
+
 # 2. CO2 ice in the atmosphere
 ```
 def co2ice_polar_cloud_distribution(info_netcdf, normalization):
@@ -25,8 +45,8 @@ Purpose: polar CO2 cloud distribution to compare with Fig.8 of Neumann et al. (2
 Inputs: info_netcdf = the object info_netcdf  
         normalization = normalize results to 2000 counts like Fig.8 of Neumann  
 
-Return: distribution_north = CO<sub>2</sub> ice cloud distribution in the northern polar region  
-        distribution_south = CO<sub>2</sub> ice cloud distribution in the southern polar region  
+Return: distribution_north = CO2 ice cloud distribution in the northern polar region  
+        distribution_south = CO2 ice cloud distribution in the southern polar region  
         latitude_north     = northern latitudes selected  
         latitude_south     = southern latitudes selected  
 ```
@@ -61,27 +81,6 @@ Return: altitude_min = minimum altitude given
         latitude_min = latitude bottom boundary
         latitude_max = latitude top boundary
 ```
-
-```
-def co2ice_cumulative_masses_polar_cap(info_netcdf):
-----------------------------------------------------
-Purpose: CO2 ice cumulative masses at the surface in polar cap region, in order to compare with
-         fig.10 of Hu et al. (2012). It works for a Mars PCM simulation configuration: iphy=10
-         and ecritphy=80. Change the parameter `ptimestep` in `constant_parameter.py` if your
-         simulation was performed with a different configuration.
-
-View mode: [co2ice: 2]
-
-Inputs: info_netcdf = the object info_netcdf
-
-Return: accumulation_co2ice_north = total amount of CO2 ice at the surface in the northern polar region
-        accumulation_co2ice_south = total amount of CO2 ice at the surface in the southern polar region
-        accumulation_precip_co2_ice_north = precipitation deposit of CO2 ice at the surface in the northern polar region
-        accumulation_precip_co2_ice_south = precipitation deposit of CO2 ice at the surface in the southern polar region
-        accumulation_direct_condco2_north = direct condensation of CO2 ice at the surface in the northern polar region
-        accumulation_direct_condco2_south = direct condensation of CO2 ice at the surface in the southern polar region
-```
-
 
 ```
 def co2ice_time_mean(info_netcdf, duration, column=None):
