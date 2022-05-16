@@ -190,7 +190,7 @@ Return: data_pressure_at_viking1 = zonal mean of surface pressure at Viking land
         data_ls                  = the time axis
 ```
 
-7. CO2 ice radius particles
+# 7. CO2 ice radius particles
 ```
 def riceco2_local_time_evolution(info_netcdf, latitude):
 --------------------------------------------------------
@@ -374,51 +374,58 @@ Return: data_final = data processed
 ```
 def temp_gg2011_fig8(info_netcdf):
 ----------------------------------
-Purpose:
+Purpose: zonal mean of temperature at LT=16h between Ls=0-30°, and difference
+         temperature between 12h and 00h, in order to compare to Fig. 8 from
+         Gonzalez-Galindo et al. (2011)
 
-View mode:
+View mode: [temp: 3]
 
-Inputs:
+Inputs: info_netcdf = the object info_netcdf 
 
-Return: data_zonal_mean_16h =
-        data_thermal_tide =
+Return: data_zonal_mean_16h = temperature at 16h
+        data_thermal_tide = temperature difference midday-midnight
 ```
 
 ```
 def temp_gg2011_fig9(info_netcdf):
 ----------------------------------
-Purpose:
+Purpose: Temperature - CO2 condensation temperature at 16h local time, between Ls=0–30°,
+         at latitude 0°N, in order to compare to Fig.9 G-G2011
 
-Inputs:
+View mode: [temp: 4]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return data_final, data_surface_local
+Return: data_final         = delta temperature
+        data_surface_local =  altitude axis
 ```
 
 ```
 def temp_stationary_wave(info_netcdf):
 --------------------------------------
-Purpose:
+Purpose: stationary wave, year mean at 0°N
 
-Inputs:
+View mode: [temp: 8]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return data_final, diff_temp
+Return: data_final = data processed
+        diff_temp  = True/False if user chose to compute temperature difference
+                     between temperature and CO2 condensation temperature
 ```
 
 
 ```
 def temp_thermal_structure_polar_region(info_netcdf):
 -----------------------------------------------------
-Purpose:
+Purpose: Thermal structure in winter polar regions at 60°N/S
 
-Inputs:
+View mode: [temp: 6, 601]
 
-Return:
+Inputs: info_netcdf = the object info_netcdf
 
-    return data_north, data_south
+Return: data_north = zonal mean temperature at 60°N
+        data_south = zonal mean temperature at 60°S
 ```
 
 
@@ -426,6 +433,8 @@ Return:
 def temp_cold_pocket(info_netcdf):
 ----------------------------------
 Purpose:
+
+View mode: [temp: 7]
 
 Inputs:
 
