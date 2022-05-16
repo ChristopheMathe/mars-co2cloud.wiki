@@ -30,10 +30,10 @@ Inputs: info_netcdf = the object info_netcdf
 
 Return: accumulation_co2ice_north = total amount of CO2 ice at the surface in the northern polar region
         accumulation_co2ice_south = total amount of CO2 ice at the surface in the southern polar region
-        accumulation_precip_co2_ice_north = precipitation deposit of CO2 ice at the surface in the northern polar region
-        accumulation_precip_co2_ice_south = precipitation deposit of CO2 ice at the surface in the southern polar region
-        accumulation_direct_condco2_north = direct condensation of CO2 ice at the surface in the northern polar region
-        accumulation_direct_condco2_south = direct condensation of CO2 ice at the surface in the southern polar region
+        accumulation_precip_co2_ice_north = precipitation deposit of CO2 ice at the surface 
+        accumulation_precip_co2_ice_south = precipitation deposit of CO2 ice at the surface
+        accumulation_direct_condco2_north = direct condensation of CO2 ice at the surface 
+        accumulation_direct_condco2_south = direct condensation of CO2 ice at the surface
 ```
 
 # 2. CO2 ice in the atmosphere
