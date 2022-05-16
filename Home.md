@@ -4,6 +4,9 @@
 You will find here information about all python scripts.
 
 
-## For ncplot.py:
+## ncplot.py
 go to [ncplot](ncplot)
+
+## packages
+go to [ncdump](packages/ncdump)
 
