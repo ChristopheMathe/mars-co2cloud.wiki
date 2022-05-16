@@ -1,3 +1,4 @@
+The CO<sub>2<sub> ice mass mixing ratio (var=co2_ice)
 
 This variable is a 4-D field, corresponding the mass mixing ratio of carbon dioxide ice (eqv to cloud).
 
