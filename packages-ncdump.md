@@ -3,8 +3,9 @@ This file open the netCDF file and extract all information needed. This files co
 ```
 def get_argument(*argv, info_netcdf):
 -------------------------------------
-purpose: read parameters given in the command line (if exist), search the directory where netcdf file are (by a
-         key name ['occigen' or the current directory]) and give the list of all netCDF files available.
+purpose: read parameters given in the command line (if exist), search the directory where netcdf file are
+         (by a key name ['occigen' or the current directory]) and give the list of all netCDF files
+          available.
 
 inputs: *argv = input argument given during the call of ncplot.py
         info_netcdf = the object info_netcdf
