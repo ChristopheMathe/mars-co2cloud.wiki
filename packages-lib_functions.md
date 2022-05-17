@@ -67,12 +67,14 @@ return: data
 ```
 def extract_at_a_local_time(info_netcdf, data=None):
 ----------------------------------------------------
-purpose:
+purpose: extract data at a given local time store in the info_netcdf object. Can take
+         info_netcdf object if data is None or take is data if it's not None.
  
 inputs: info_netcdf = the info_netcdf object
-        data        = 
+        data        = deal with data instead of info_netcdf object
 
-return: data_processed, local_time
+return: data_processed = data processed
+        local_time     = the local
 ```
 
 ```
