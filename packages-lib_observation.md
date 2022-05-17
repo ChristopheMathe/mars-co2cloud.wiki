@@ -107,11 +107,30 @@ return: data_sols_unique     = time axis
 ```
 
 ```
-def :
+def boundaries_seasonal_caps():
 -----------------------------------------
-purpose: 
+purpose: extract CO2 ice boundaries seasonal caps from Hu et al. (2012),
+         inferred from MCS data.
 
 inputs:
 
-return:
+return: north_ls               = solar longitude axis in the northern polar region 
+        north_boundaries       = boundaries data
+        north_boundaries_error = error on boundaries data
+        south_ls               = solar longitude axis in the southern polar region
+        south_boundaries       = boundaries data
+        south_boundaries_error = error on boundaries data
+```
+
+```
+def get_polar_cap():
+--------------------
+purpose: extract polar CO$_2$ ice caps from TES data (Titus et al. (2005)).
+
+inputs:
+
+return: data_ls        = solar longitude axis
+        data_latitude  = latitude axis
+        data_longitude = longitude axis
+        co2_ice_cover  = CO2 ice at the surface data
 ```
