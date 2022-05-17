@@ -80,7 +80,8 @@ return: data_processed = data processed
 ```
 def extract_at_max_co2_ice(data, x, y, shape_big_data):
 -------------------------------------------------------
-purpose: extract a variable data from the location where the amount of CO2 ice is maximal along longitude and altitude.
+purpose: extract a variable data from the location where the amount of CO2 ice is maximal along longitude
+         and altitude.
 
 inputs: data           = data array
         x              = 2-D array altitude index where CO2 ice is maximal
