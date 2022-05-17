@@ -20,54 +20,59 @@ def check_local_time(data_time, selected_time=None):
 ----------------------------------------
 purpose: check the time axis how many local time are available if
          your netCDF file has not be post-processed with the 
-         localtime.e tool from the Mars PCM.
+         localtime.e tool from the Mars PCM. Also, infer is the
+         netCDF file is a stats.nc file from Mars PCM.
 
-inputs: data_time     =
-        selected_time =
+inputs: data_time     = time dimension array 
+        selected_time = if you select a specific local time
 
-return: data_local_time =
-        idx             =
-        stats_file      =
+return: data_local_time = all local time available
+        idx             = index of the first apparition of the selected_time
+        stats_file      = True/False if filename is a stats.nc file
 ```
 
 ```
-def :
-----------------------------------------
-purpose:
+def create_gif(filenames):
+--------------------------
+purpose: create a GIF from several figures.
 
-inputs:
+inputs: filenames = list of name figure
 
 return:
 ```
 
 ```
-def :
-----------------------------------------
+def compute_column_density(info_netcdf, altitude=None):
+-------------------------------------------------------
+purpose: compute the species column density.
+
+inputs: info_netcdf = the info_netcdf object
+        altitude    = altitude range to compute column density 
+
+return: idx_altitude_min = minimum altitude index
+        idx_altitude_max = maximum altitude index
+```
+
+```
+def compute_diurnal_mean(info_netcdf, data):
+--------------------------------------------
+purpose: compute diurnal mean.
+
+inputs: info_netcdf = the info_netcdf object
+        data        = array to compute the diurnal mean
+
+return: data
+```
+
+```
+def extract_at_a_local_time(info_netcdf, data=None):
+----------------------------------------------------
 purpose:
+ 
+inputs: info_netcdf = the info_netcdf object
+        data        = 
 
-inputs:
-
-return:
-```
-
-```
-def :
-----------------------------------------
-purpose:
-
-inputs:
-
-return:
-```
-
-```
-def :
-----------------------------------------
-purpose:
-
-inputs:
-
-return:
+return: data_processed, local_time
 ```
 
 ```
