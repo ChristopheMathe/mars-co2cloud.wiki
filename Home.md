@@ -30,7 +30,7 @@ If you want to plot some figures with variable:
 * [create_infofile](packages-create_infofile)
 * [data_processing](packages-data_processing)
 * [displays](packages-displays)
-* [lib_fucntions](packages-lib_functions)
+* [lib_functions](packages-lib_functions)
 * [lib_observation](packages-lib_observation) 
 * [ncdump](packages-ncdump)
 
