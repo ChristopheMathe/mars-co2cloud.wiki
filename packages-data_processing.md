@@ -11,8 +11,8 @@ Purpose: Select the CO2 ice at the surface at Viking landers location
 
 Inputs: info_netcdf = the object info_netcdf  
 
-Return: data_at_viking1 = CO2 ice at the surface at Vikin lander 1 site  
-        data_at_viking2 = CO2 ice at the surface at Vikin lander 2 site  
+Return: data_at_viking1 = CO2 ice at the surface at Viking lander 1 site  
+        data_at_viking2 = CO2 ice at the surface at Viking lander 2 site  
         data_time       = the time axis  
 ```
 
