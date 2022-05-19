@@ -78,7 +78,7 @@ def co2ice_cloud_localtime_along_ls(info_netcdf):
 Purpose: compute the zonal mean and latitudinal mean (if boundaries given) of CO2 ice
          [mass mixing ratio/column density] for each local time along the year.
 
-view_mode: [co2_ice: 9, 901]
+view mode: [co2_ice: 9, 901]
 
 Inputs: info_netcdf = the object info_netcdf
 
