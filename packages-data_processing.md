@@ -9,6 +9,8 @@ Purpose: Select the CO2 ice at the surface at Viking landers location
          # https://nssdc.gsfc.nasa.gov/planetary/viking.html  
          # Viking 2:  (47.67°N, 134.28°E) near Utopia Planitia  
 
+View mode: [co2ice: 4]
+
 Inputs: info_netcdf = the object info_netcdf  
 
 Return: data_at_viking1 = CO2 ice at the surface at Viking lander 1 site  
@@ -42,6 +44,7 @@ def co2ice_polar_cloud_distribution(info_netcdf, normalization):
 ----------------------------------------------------------------
 Purpose: polar CO2 cloud distribution to compare with Fig.8 of Neumann et al. (2003)   
 
+View mode: [co2_ice: 4]
 Inputs: info_netcdf = the object info_netcdf  
         normalization = normalize results to 2000 counts like Fig.8 of Neumann  
 
@@ -56,6 +59,8 @@ def co2ice_cloud_evolution(info_netcdf):
 ----------------------------------------
 Purpose: cloud evolution with CO2 saturation, temperature, CO2 ice radius particles, CCN used,
          and water ice for each time, mean over latitudes 15°S and 15°N
+
+View mode: [co2_ice: 5]
 
 Inputs: info_netcdf = the object info_netcdf
 
