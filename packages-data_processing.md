@@ -324,7 +324,7 @@ def satuco2_altitude_longitude(info_netcdf):
 --------------------------------------------
 Purpose: Saturation at 0°N along longitude
 
-View mode: [satuco2, 5]
+View mode: [satuco2: 5]
 
 Inputs: info_netcdf = the object info_netcdf 
 
@@ -336,7 +336,7 @@ def satuco2_maxvalue_with_maxalt(info_netcdf):
 ----------------------------------------------
 Purpose: Max saturation with its location
 
-View mode: [satuco2, 7]
+View mode: [satuco2: 7]
 
 Inputs: info_netcdf = the object info_netcdf 
 
