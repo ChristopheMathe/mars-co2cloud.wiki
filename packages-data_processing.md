@@ -503,6 +503,7 @@ View mode: [emis: 2, 201], [h2o_ice_s: 1], [radflux: 2], [tsurf: 2] and
            those in def co2ice_time_mean
 
 Inputs: info_netcdf = the object info_netcdf
+        duration    = binning time
 
 Return: data_mean = data processed
         time_bin  = time axis
