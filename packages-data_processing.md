@@ -401,7 +401,7 @@ View mode: [temp: 4]
 Inputs: info_netcdf = the object info_netcdf
 
 Return: data_final         = delta temperature
-        data_surface_local =  altitude axis
+        data_surface_local = altitude axis
 ```
 
 ```
